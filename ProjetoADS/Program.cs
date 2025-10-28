@@ -16,7 +16,7 @@ namespace ProjetoADS
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmSplashs());
+            Application.Run(new frmcliente());
         }
     }
 }

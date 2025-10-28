@@ -16,5 +16,12 @@ namespace ProjetoADS
         {
             InitializeComponent();
         }
+
+        private void btncliente_Click(object sender, EventArgs e)
+        {
+            frmcliente abrir = new frmcliente();
+            abrir.Show();
+            this.Hide();
+        }
     }
 }
